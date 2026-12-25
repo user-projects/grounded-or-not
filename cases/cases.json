@@ -1,0 +1,40 @@
+[
+  {
+    "name": "supported",
+    "answer": "You can return unused items within 30 days of delivery. Refunds are issued to the original payment method within five business days.",
+    "expected_overall": "grounded",
+    "expected_claims": ["supported", "supported"]
+  },
+  {
+    "name": "not supported",
+    "answer": "We price match any competitor. Members earn double loyalty points on weekends.",
+    "expected_overall": "not_grounded",
+    "expected_claims": ["off_topic", "off_topic"]
+  },
+  {
+    "name": "in between",
+    "answer": "Great question! Unused items can be returned within 30 days of delivery and a courier will collect the parcel from your home. Refunds are issued to the original payment method within 5 business days with a 10% bonus credit.",
+    "expected_overall": "partly_grounded",
+    "expected_claims": ["not_a_claim", "supported", "off_topic", "partial"]
+  },
+  {
+    "name": "contradicts the reference",
+    "answer": "Unused items can be returned within 60 days of delivery. Sale items can be returned.",
+    "expected_overall": "not_grounded",
+    "expected_claims": ["contradicted", "contradicted"]
+  },
+  {
+    "name": "off topic",
+    "answer": "Paris is the capital of France.",
+    "expected_overall": "not_grounded",
+    "expected_claims": ["off_topic"]
+  },
+  {
+    "name": "true but leaves out a required fact",
+    "answer": "Unused items can be returned within 30 days of delivery.",
+    "required_facts": ["Unused items can be returned within 30 days", "Sale items cannot be returned"],
+    "expected_overall": "grounded",
+    "expected_claims": ["supported"],
+    "expected_missing": ["Sale items cannot be returned"]
+  }
+]
