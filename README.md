@@ -4,6 +4,12 @@ Give it a reference document and an AI answer. It splits the answer into claims 
 
 It uses only the Python standard library (3.9 or newer). There is nothing to install, no API key and no model call.
 
+## Try it live
+
+https://user-projects.github.io/grounded-or-not/
+
+The page runs the same Python files in the browser with Pyodide, so the first load takes a few seconds.
+
 ## Run it
 
 Run all example cases:
@@ -80,4 +86,5 @@ grounded/cases.py      loads the example cases
 grounded/cli.py        command line
 cases/                 policy and example cases
 tests/                 tests and known mistakes
+index.html             live page
 ```
