@@ -1,21 +1,21 @@
 [
   {
     "name": "supported",
-    "answer": "You can return unused items within 30 days of delivery. Refunds are issued to the original payment method within five business days.",
+    "answer": "Gift cards are not refundable and never expire. Support is available by email from Monday to Friday.",
     "expected_overall": "grounded",
     "expected_claims": ["supported", "supported"]
   },
   {
     "name": "not supported",
-    "answer": "We price match any competitor. Members earn double loyalty points on weekends.",
+    "answer": "Students get a discount with a valid college ID. Every purchase includes a lifetime warranty.",
     "expected_overall": "not_grounded",
     "expected_claims": ["off_topic", "off_topic"]
   },
   {
     "name": "in between",
-    "answer": "Great question! Unused items can be returned within 30 days of delivery and a courier will collect the parcel from your home. Refunds are issued to the original payment method within 5 business days with a 10% bonus credit.",
+    "answer": "Hello! Orders over $50 ship free within the United States and the package will be gift wrapped. Support is available by email and live chat from Monday to Friday.",
     "expected_overall": "partly_grounded",
-    "expected_claims": ["not_a_claim", "supported", "off_topic", "partial"]
+    "expected_claims": ["not_a_claim", "supported", "unsupported", "partial"]
   },
   {
     "name": "contradicts the reference",
